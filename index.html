@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Christopher Sibaja Lara - Curriculum Vitae</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; }
+        header { background: #273c75; color: #fff; padding: 2rem 1rem 1rem 1rem; text-align: center; }
+        .actions { display: flex; justify-content: center; gap: 1rem; margin: 1.5rem 0; flex-wrap: wrap; }
+        .actions button {
+            background: #4078c0;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .actions button:hover { background: #1a5276; }
+        section { display: none; max-width: 700px; margin: 1rem auto; background: #fff; padding: 2rem; border-radius: 6px; box-shadow: 0 2px 8px #bbb3; }
+        section.active { display: block; }
+        @media (max-width: 800px) {
+            section { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Christopher Sibaja Lara</h1>
+        <h2>Curriculum Vitae</h2>
+    </header>
+    <nav class="actions">
+        <button onclick="showSection('sobre-mi')">Sobre Mí</button>
+        <button onclick="showSection('datos')">Datos personales</button>
+        <button onclick="showSection('formacion')">Formación académica</button>
+        <button onclick="showSection('experiencia')">Experiencia laboral</button>
+        <button onclick="showSection('adicional')">Formaciones adicionales</button>
+    </nav>
+
+    <section id="sobre-mi" class="active">
+        <h3>Sobre Mí</h3>
+        <p>
+        Mi nombre es Christopher Sibaja Lara y soy un joven apasionado por aprender cosas nuevas cada día, 
+        me gusta que las cosas se hagan a mi manera y me gusta enfrentar nuevos desafíos.
+        </p>
+    </section>
+    <section id="datos">
+        <h3>Datos personales</h3>
+        <ul>
+            <li><strong>Nombre completo:</strong> Christopher Sibaja Lara</li>
+            <li><strong>Edad:</strong> 19 años</li>
+            <li><strong>Ciudad:</strong> Ciudad del Carmen, Campeche</li>
+            <li><strong>Teléfono:</strong> 9381898541</li>
+            <li><strong>Correo:</strong> sibajajuegos@gmail.com</li>
+        </ul>
+    </section>
+    <section id="formacion">
+        <h3>Formación académica</h3>
+        <ul>
+            <li><strong>Primaria:</strong> El Tesoro del Saber (3 años), Justo Sierra Méndez (3 años)</li>
+            <li><strong>Secundaria:</strong> Sor Juana Inés de la Cruz</li>
+            <li><strong>Preparatoria:</strong> Centro de Estudios Arquímedes Acapulco A.C.</li>
+            <li><strong>Universidad:</strong> Universidad Autónoma Del Carmen (UNACAR) - Ingeniería Mecánica (Actualmente cursando)</li>
+        </ul>
+    </section>
+    <section id="experiencia">
+        <h3>Experiencia laboral</h3>
+        <p>No cuento con experiencia laboral por el momento.</p>
+    </section>
+    <section id="adicional">
+        <h3>Formaciones adicionales</h3>
+        <ul>
+            <li>Curso de Emprendimiento Ágil de Negocios</li>
+            <li>Curso de Contabilidad Básica</li>
+            <li>Curso de Soldadura Básica</li>
+            <li>Curso de Electricidad Básica</li>
+        </ul>
+    </section>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+        // Al cargar la página, mostrar la sección Sobre Mí
+        window.onload = function() {
+            showSection('sobre-mi');
+        }
+    </script>
+</body>
+</html>
